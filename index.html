@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Магазин бытовой химии</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#1e88e5;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.cart{
+    background:white;
+    color:#1e88e5;
+    padding:10px 15px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.search-box{
+    padding:20px;
+    text-align:center;
+}
+
+.search-box input{
+    width:80%;
+    max-width:600px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+h2{
+    padding:20px;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    padding:20px;
+}
+
+.category{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    cursor:pointer;
+}
+
+.category:hover{
+    background:#1e88e5;
+    color:white;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.product{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+}
+
+.product img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.product h3{
+    margin:10px 0;
+}
+
+.price{
+    color:green;
+    font-size:20px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+button{
+    background:#1e88e5;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+.category{
+    text-decoration:none;
+    color:#333;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.contacts{
+    background:white;
+    margin:20px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.contacts h2{
+    color:#1976d2;
+    margin-bottom:15px;
+}
+
+.contacts p{
+    font-size:16px;
+    color:#333;
+    margin:10px 0;
+}
+
+.contacts a{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.contacts a:hover{
+    background:#1ebe5d;
+    transform:scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🛒 YASIN</div>
+
+ <a href="korzina.html" style="color:white; text-decoration:none;"><div class="cart">
+🛒 Корзина: <span id="cartCount">0</span>
+</div></a>
+
+</header>
+
+<div class="search-box">
+    <input type="text" placeholder="Поиск товаров...">
+</div>
+</body>
+
+<h2>Категории</h2>
+
+<section class="categories">
+   <a href="cay.html" class="category">🍵 Чай </a>
+<a href="kofe.html" class="category">☕ Кофе </a>
+<a href="napitki.html" class="category">🥤 Напитки </a>
+<a href="voda.html" class="category">💧 Вода </a>
+<a href="moloko.html" class="category">🥛 Молочные продукты </a>
+<a href="hleb.html" class="category">🍞 Хлеб </a>
+<a href="pechenie.html" class="category">🍪 Печенье </a>
+<a href="konfety.html" class="category">🍬 Конфеты </a>
+<a href="shokolad.html" class="category">🍫 Шоколад </a>
+<a href="muka.html" class="category">🌾 Мука </a>
+<a href="krupy.html" class="category">🍚 Крупы </a>
+<a href="makarony.html" class="category">🍝 Макароны </a>
+<a href="myaso.html" class="category">🥩 Мясо </a>
+<a href="ovoshi.html" class="category">🥬 Овощи </a>
+<a href="frukty.html" class="category">🍎 Фрукты </a>
+<a href="soki.html" class="category">🧃 Соки </a>
+<a href="konservy.html" class="category">🥫 Консервы </a>
+<a href="bumaga.html" class="category">🧻 Бумага </a>
+<a href="bytovaya_himiya.html" class="category">🧼 Бытовая химия </a>
+
+</section>
+
+
+
+<script>
+
+
+JSON.parse(localStorage.getItem("cart"))
+
+|| [];
+
+updateCount();
+
+function addToCart(name,price){
+
+cart.push({
+
+name:name,
+
+price:price
+
+});
+
+localStorage.setItem(
+
+"cart",
+
+JSON.stringify(cart)
+
+);
+
+updateCount();
+
+alert(name+" добавлен в корзину");
+
+}
+
+function updateCount(){
+
+document.getElementById("count").innerText =
+
+cart.length;
+
+}
+
+function openCart(){
+
+let text="";
+
+let total=0;
+
+cart.forEach((item,index)=>{
+
+text +=
+
+(index+1)+". "+
+
+item.name+
+
+" - "+
+
+item.price+
+
+" сом\n";
+
+total += item.price;
+
+});
+
+text += "\nИтого: "+total+" сом";
+
+let action =
+
+prompt(
+
+text+
+
+"\n\nВведите номер товара для удаления:"
+
+);
+
+if(action){
+
+let number =
+
+parseInt(action)-1;
+
+if(number >=0 &&
+
+number < cart.length){
+
+cart.splice(number,1);
+
+localStorage.setItem(
+
+"cart",
+
+JSON.stringify(cart)
+
+);
+
+updateCount();
+
+alert("Товар удалён");
+
+}
+
+}
+
+}
+
+function searchCategory(){
+
+let input =
+
+document.getElementById("search")
+
+.value.toLowerCase();
+
+let cards =
+
+document.querySelectorAll(".category");
+
+cards.forEach(card=>{
+
+if(
+
+card.innerText
+
+.toLowerCase()
+
+.includes(input)
+
+){
+
+card.style.display="block";
+
+}else{
+
+card.style.display="none";
+
+}
+
+});
+
+}
+
+</script>
+
+<script>
+
+ cart = [];
+
+function addToCart(name, price){
+
+    cart.push({
+        name: name,
+        price: price
+    });
+
+    document.getElementById("cartCount").innerText = cart.length;
+
+    showCart();
+}
+
+function showCart(){
+
+    let cartList = document.getElementById("cartList");
+
+    cartList.innerHTML = "";
+
+    cart.forEach(item => {
+
+        cartList.innerHTML += `
+            <li>${item.name} - ${item.price} сом</li>
+        `;
+
+    });
+
+}
+
+</script>
+
+<script>
+
+let cart  = JSON.parse(localStorage.getItem("cart")) || [];
+
+document.getElementById("cartCount").innerText = cart.length;
+
+</script>
+
+</body>
+
+</html>

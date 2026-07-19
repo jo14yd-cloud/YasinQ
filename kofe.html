@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кофе</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#1e88e5;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.back{
+    display:inline-block;
+    margin:20px;
+    padding:10px 15px;
+    background:#1e88e5;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.product{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+
+}
+
+.product h3{
+    margin:10px 0;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.buy-btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.buy-btn:hover{
+    opacity:0.9;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>☕ Кофе </h1>
+</header>
+
+<a href="index.html" class="back">← Назад</a>
+
+
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/11417897/2a0000018ef84208f5ad0da6f3666a04731c/orig" width="200" alt="chempion"
+       >
+        <h3>JOKEY FAVORITE 95g</h3>
+        <p class="price">220 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('JOKEY FAVORITE 95g',220)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+
+    
+
+<div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/11240005/2a0000019211211170c6d70059ae5ee3fa6d/9hq" width="150" alt="chempion"
+       >
+        <h3>JOKEY IMPER 95g</h3>
+        <p class="price">270 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('JOKEY IMPER 95g',270)">Добавить в корзину</a>
+        
+        
+    </div>
+
+    
+>
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=52b058435f96db7f903db91ae3797d7a_l-5236798-images-thumbs&n=13" width="200" alt="chempion"
+       >
+        <h3>JOKEY TRIUMPH 95g</h3>
+        <p class="price">270 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('JOKEY TRIUMPH 95g',270)">Добавить в корзину</a>
+        
+        
+    </div>
+>
+    
+
+    <div class="product">
+        <img src="https://main-cdn.sbermegamarket.ru/big1/hlr-system/-5/69/01/29/05/81/9/100027063563b0.jpg" width="200" alt="chempion"
+       >
+        <h3>NESKAFE GOLD 95g</h3>
+        <p class="price">330 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('NESKAFE GOLD 95g',330)">Добавить в корзину</a>
+        
+        
+    </div>
+>
+    <div class="product">
+        <img src="https://main-cdn.sbermegamarket.ru/big1/hlr-system/-5/69/01/29/05/81/9/100027063563b0.jpg" width="200" alt="chempion"
+       >
+        <h3>NESKAFE GOLD 47,5g</h3>
+        <p class="price">230 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('NESKAFE GOLD 47,5g',230)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://gosudarnn.ru/upload/iblock/f35/uzdfd5pf9o2lbe3tn05tzdlt4gz4wntw.jpg" width="200" alt="chempion"
+       >
+        <h3>BLACK IN BLACK 85g</h3>
+        <p class="price">300 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BLACK IN BLACK 85g',300)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/11535894/2a0000018c4df7b3f7da79b50f3ce5ea69c2/orig" width="200" alt="chempion"
+       >
+        <h3>MACCOFFEE DI TORINO 20шт</h3>
+        <p class="price">380 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('MACCOFFEE DI TORINO 20шт',380)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://naturcoffee.ru/image/cache/catalog/tovary/0/wa-data-public-shop-products-00-92-9200-images-6897-6897-970-1000x1000.jpg" width="200" alt="chempion"
+       >
+        <h3>MACCOFFEE THE ORGINAL 20шт</h3>
+        <p class="price">110 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('MACCOFFEE THE ORGINAL 20шт',110)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/5320264/2a000001917c729d25f01cc5f288a321a703/orig" width="250" alt="chempion"
+       >
+        <h3>TORA BIKA 20шт</h3>
+        <p class="price">380 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('TORA BIKA 20шт',380)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://minio.clevermart.kz/food/images/2024/3/19/bf440f9d-b210-4467-9b84-7007a72af822/M_4870204140064_1.jpg" width="200" alt="chempion"
+       >
+        <h3>BETA CAFFITTO  25шт</h3>
+        <p class="price">250 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA CAFFITTO  25шт',250)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=646749875a2411c8bb5f36957d582fa29912db79-10907882-images-thumbs&n=13" width="200" alt="chempion"
+       >
+        <h3>MACCOFFEE AMERICAN CREAM 20шт</h3>
+        <p class="price">450 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('MACCOFFEE AMERICAN CREAM 20шт',450)">Добавить в корзину</a>
+        
+        
+    </div>
+>
+
+<div class="product">
+        <img src="https://semeiniy.kz/wa-data/public/shop/products/61/92/119261/images/37804/37804.970.jpg" width="200" alt="chempion"
+       >
+        <h3>MACCOFFEE AMERICAN CREAM 1шт</h3>
+        <p class="price">25 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('MACCOFFEE AMERICAN CREAM 1шт',25)">Добавить в корзину</a>
+        
+        
+    </div>
+
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/11535894/2a0000018c4df7b3f7da79b50f3ce5ea69c2/orig" width="200" alt="chempion"
+       >
+        <h3>MACCOFFEE DI TORINO 1шт</h3>
+        <p class="price">25 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('MACCOFFEE DI TORINO 1шт',25)">Добавить в корзину</a>
+        
+        
+    </div>
+
+    >
+    <div class="product">
+        <img src="https://naturcoffee.ru/image/cache/catalog/tovary/0/wa-data-public-shop-products-00-92-9200-images-6897-6897-970-1000x1000.jpg" width="200" alt="chempion"
+       >
+        <h3>MACCOFFEE THE ORGINAL 1шт</h3>
+        <p class="price">10 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('MACCOFFEE THE ORGINAL 1шт',10)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://api.kdvonline.ru/thumbnail/740x740/50/189/50189.png" width="200" alt="chempion"
+       >
+        <h3>BRIDGE COFFE 1шт</h3>
+        <p class="price">15 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BRIDGE COFFE 1шт',15)">Добавить в корзину</a>
+        
+        
+    </div>
+    >
+     <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/14832725/2a0000019888683d8d3591f437e43b0a14fb/orig" width="200" alt="chempion"
+       >
+        <h3>BRIDGE COFFE LATTE 1шт</h3>
+        <p class="price">15 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BRIDGE COFFE LATTE 1шт',15)">Добавить в корзину</a>
+        
+        
+    </div>
+
+
+
+    <script>
+function addToCart(name, price){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+        name:name,
+        price:price
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("Товар добавлен в корзину");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЧАЙ</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#1e88e5;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.back{
+    display:inline-block;
+    margin:20px;
+    padding:10px 15px;
+    background:#1e88e5;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.product{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+
+}
+
+.product h3{
+    margin:10px 0;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.buy-btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.buy-btn:hover{
+    opacity:0.9;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🍵 Чай</h1>
+</header>
+
+<a href="index.html" class="back">← Назад</a>
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/3741589/img_id7777166191090519622.jpeg/orig" width="150" alt="CHEMPION 500g">
+     <h3>CHEMPION 500g</h3>
+        <p class="price">600 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('CHEMPION 500g',600)">Добавить в корзину</a>
+        
+        
+    </div>
+
+>
+    
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/3741589/img_id7777166191090519622.jpeg/orig" width="150" alt="CHEMPION 250g">
+     <h3>CHEMPION 250g</h3>
+        <p class="price">300 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('CHEMPION 250g',300)">Добавить в корзину</a>
+        
+        
+    </div>
+
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/3741589/img_id7777166191090519622.jpeg/orig" width="150" alt="CHEMPION 500g">
+     <h3>CHEMPION 100g</h3>
+        <p class="price">120 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('CHEMPION 100g',120)">Добавить в корзину</a>
+        
+        
+    </div>
+
+    >
+
+    <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-1-0/c600/7750531908.jpg" width="150"  alt="chempion"
+       >
+        <h3>CHEMPION 500g</h3>
+        <p class="price">420 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('CHEMPION 500g',420)">Добавить в корзину</a>
+        
+    </div>
+>
+     <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-1-0/c600/7750531908.jpg" width="150"  alt="chempion" >
+        <h3>CHEMPION 250g</h3>
+        <p class="price">300 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('CHEMPION 250g',300)">Добавить в корзину</a>
+        
+    </div>
+
+>
+     <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-1-0/c600/7750531908.jpg" width="150"  alt="chempion"
+       >
+        <h3>CHEMPION 100g</h3>
+        <p class="price">100 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('CHEMPION 100g',100)">Добавить в корзину</a>
+        
+    </div>
+    >
+
+    
+
+   
+
+    <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-b/c600/6669550523.jpg" width="150"  alt="chempion"
+       >
+        <h3>BETA TEA 250g</h3>
+        <p class="price">300 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA TEA 250g',300)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+
+    
+
+    <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-b/c600/6669550523.jpg" width="150"  alt="chempion">
+       
+        <h3>BETA TEA 100g</h3>
+        <p class="price">120 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA TEA 100g',120)">Добавить в корзину</a>
+        
+    </div>
+>
+    
+    <div class="product">
+        <img src="https://k-group.kz/upload/iblock/f9a/dlo0ddml8jeqnvs74u608i5eobh0xe6s.jpg" width="200"  alt="chempion">
+       
+        <h3>BETA TEA 250g</h3>
+        <p class="price">190 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA TEA 250g',190)">Добавить в корзину</a>
+        
+    </div>
+>
+
+    <div class="product">
+        <img src="https://k-group.kz/upload/iblock/f9a/dlo0ddml8jeqnvs74u608i5eobh0xe6s.jpg" width="200"  alt="chempion">
+       
+        <h3>BETA TEA 100g</h3>
+        <p class="price">90 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA TEA 100g',90)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+
+
+    <div class="product">
+        <img src="https://betatea.ru/upload/iblock/598/59843ed80dbb7119640ecc7cb081014f.jpg" width="150"  alt="chempion">
+       
+        <h3>BAYCE 420g</h3>
+        <p class="price">350 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BAYCE 420g',350)">Добавить в корзину</a>
+        
+    </div>
+
+
+    >
+
+    <div class="product">
+        <img src="https://betatea.ru/upload/iblock/598/59843ed80dbb7119640ecc7cb081014f.jpg" width="150"  alt="chempion">
+       
+        <h3>BAYCE 220g</h3>
+        <p class="price">190 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BAYCE 220g',190)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+<div class="product">
+        <img src="https://betatea.ru/upload/iblock/598/59843ed80dbb7119640ecc7cb081014f.jpg" width="150"  alt="chempion">
+       
+        <h3>BAYCE 100g</h3>
+        <p class="price">85 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BAYCE 100g',85)">Добавить в корзину</a>
+        
+    </div>
+    >
+
+
+    <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-1-c/c600/7284963612.jpg" width="270"  alt="chempion">
+       
+        <h3>BAYCE 400g</h3>
+        <p class="price">200 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BAYCE 400g',200)">Добавить в корзину</a>
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://cdn1.ozone.ru/s3/multimedia-1-c/c600/7284963612.jpg" width="270"  alt="chempion">
+       
+        <h3>BAYCE 100g</h3>
+        <p class="price">75 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BAYCE 100g',75)">Добавить в корзину</a>
+        
+    </div>
+    >
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/11393590/2a000001947025808bcb0244484ce77fbbbc/orig" width="150"  alt="chempion">
+       
+        <h3>TESS STYLE 100g</h3>
+        <p class="price">110 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('TESS STYLE 100g',110)">Добавить в корзину</a>
+        
+    </div>
+>
+<div class="product">
+        <img src="https://cdn.api.lenta.com/resample/webp/900x900/photo/104389/6c3ed1fe-df3d-4c8b-a18a-e4fadba00750.png" width="150"  alt="chempion">
+       
+        <h3>TESS LIME 100g</h3>
+        <p class="price">110 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('TESS LIME 100g',110)">Добавить в корзину</a>
+        
+    </div>
+    >
+
+    <div class="product">
+        <img src="https://naturcoffee.ru/image/cache/catalog/goods/9/624631439-produkty-pitaniya-chaj-chaj-chernyj-chaj-chernyj-listovoj-pleasure-100-g-tess-sn-1000x1000.jpg" width="250"  alt="chempion">
+       
+        <h3>TESS PLEASURE 100g</h3>
+        <p class="price">110 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('TESS PLEASURE 100g',110)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+
+    <div class="product">
+        <img src="https://cdn.ime.by/UserFiles/images/catalog/Goods/3310/01793310/norm/01793310.n_1.png?s=1000x1000" width="200"  alt="chempion">
+       
+        <h3>TESS BERGAMOT 100g</h3>
+        <p class="price">110 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('TESS BERGAMOT 100g',110)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/5341376/img_id8201609945654155616.jpeg/orig" width="200"  alt="chempion">
+       
+        <h3>TESS EARL GREY 100g</h3>
+        <p class="price">110 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('TESS EARL GREY 100g',110)">Добавить в корзину</a>
+        
+    </div>
+
+
+    >
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=921cb6c3706c4455a2d7fc5bf8b04a25_l-5234560-images-thumbs&n=13" width="200"  alt="chempion">
+       
+        <h3>GREENFELD EARLE GREY 100g</h3>
+        <p class="price">150 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('GREENFELD EARLE GREY 100g',150)">Добавить в корзину</a>
+        
+    </div>
+
+
+    >
+
+    <div class="product">
+        <img src="https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3OTMxL29yaWdpbmFsLzEvMjAyNi0wNi0yMiUyMDExJTNBMTUlM0EyMS4xNzA5NzAlMkIwMCUzQTAwLzQ3OTMxXzEuanBn" width="200"  alt="chempion">
+       
+        <h3>GREENFELD GOLDEN CEYLON 100g</h3>
+        <p class="price">150 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('GREENFELD GOLDEN CEYLON 100g',150)">Добавить в корзину</a>
+        
+    </div>
+
+>
+
+<div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/5391389/2a00000190a7402583eb557f6b32fb7fdbd9/orig" width="200"  alt="chempion">
+       
+        <h3>GREENFELD FLIYING DRAGON 100g</h3>
+        <p class="price">150 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('GREENFELD FLIYING DRAGON 100g',150)">Добавить в корзину</a>
+        
+</div>
+
+>
+
+<div class="product">
+        <img src="https://sladkond.ru/upload/iblock/ae9/i7v0vf8q6k44swa8lelibp3ag5d0gbyk/cca009b6_0f9e_11f0_83c8_00155dcd6812_5b5d7e06_1078_11f0_83c8_00155dcd6812.jpeg" width="350"  alt="chempion">
+       
+        <h3>PIALA №110 100g</h3>
+        <p class="price">80 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('PIALA №110 100g',80)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=50df1a5c2591affaacd4f88db8c9585d9c9e29c0-5250085-images-thumbs&n=13" width="350"  alt="chempion">
+       
+        <h3>PIALA PEKOE PREMIUM 100g</h3>
+        <p class="price">120 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('PIALA PEKOE PREMIUM 100g',120)">Добавить в корзину</a>
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://sladkond.ru/upload/iblock/22d/9o79b5uqwr7deqg2ymxjx66dgzuuw6ae/90d54172_0f80_11f0_83c8_00155dcd6812_be0bf4da_1078_11f0_83c8_00155dcd6812.jpeg" width="350"  alt="chempion">
+       
+        <h3>PIALA KENIYA 100g</h3>
+        <p class="price">90 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('PIALA KENIYA 100g',90)">Добавить в корзину</a>
+        
+    </div>
+    >
+
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/5283489/img_id789719826358666521.jpeg/orig" width="350"  alt="chempion">
+       
+        <h3>PIALA KENISKIY 10ШТ</h3>
+        <p class="price">80 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('PIALA KENISKIY 10ШТ',80)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+    <div class="product">
+        <img src="https://api.technodom.kz/f3/api/v1/images/800/800/af_239e6d2222c7f6d7897ebb6a12ea9bb1.jpg" width="350"  alt="chempion">
+       
+        <h3>PIALA ZELENIY 25ШТ</h3>
+        <p class="price">80 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('PIALA ZELENIY 25ШТ',80)">Добавить в корзину</a>
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://basket-02.wbbasket.ru/vol147/part14714/14714119/images/big/1.webp" width="200"  alt="chempion">
+       
+        <h3>PIALA GRANULA 500g</h3>
+        <p class="price">320 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('PIALA GRANULA 500g',320)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+
+    <div class="product">
+        <img src="https://main-cdn.sbermegamarket.ru/big2/hlr-system/-46/782/084/810/814/40/600002453512b2.jpeg" width="300"  alt="chempion">
+       
+        <h3>SHAH EARLE GREY 230g</h3>
+        <p class="price">150 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('SHAH EARLE GREY 230g',150)">Добавить в корзину</a>
+        
+    </div>
+    >
+    <div class="product">
+        <img src="https://ir.ozone.ru/s3/multimedia-1-7/c600/7181735443.jpg" width="200"  alt="chempion">
+       
+        <h3>SHAH BERGAMOT 230g</h3>
+        <p class="price"> 150 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('SHAH BERGAMOT 230g',150)">Добавить в корзину</a>
+        
+    </div>
+
+>
+<div class="product">
+        <img src="https://main-cdn.sbermegamarket.ru/big2/hlr-system/-46/782/084/810/814/40/600002453512b2.jpeg" width="300"  alt="chempion">
+       
+        <h3>SHAH EARLE GREY 100g</h3>
+        <p class="price">100 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('SHAH EARLE GREY 100g',100)">Добавить в корзину</a>
+        
+    </div>
+    >
+<div class="product">
+        <img src="https://ir.ozone.ru/s3/multimedia-1-7/c600/7181735443.jpg" width="200"  alt="chempion">
+       
+        <h3>SHAH BERGAMOT 90g</h3>
+        <p class="price">70 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('SHAH BERGAMOT 90g',70)">Добавить в корзину</a>
+        
+    </div>
+    >
+    
+    >
+
+     <div class="product">
+        <img src="https://avatars.mds.yandex.net/get-mpic/14464463/2a00000196d3d0ddd9796b13d4fefeaa6165/orig" width="300"  alt="chempion">
+       
+        <h3>RICHARD ROYAL CELON 90g</h3>
+        <p class="price">150 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('RICHARD ROYAL CELON 90g',150)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+     <div class="product">
+        <img src="https://mnenado.storage.yandexcloud.net/images/6/d9c4a889-75be-43ad-af17-581566654b28.jpg" width="200"  alt="chempion">
+       
+        <h3>RICHARD LORD GREY 180g</h3>
+        <p class="price">280 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('RICHARD LORD GREY 180g',280)">Добавить в корзину</a>
+        
+    </div>
+>
+ <div class="product">
+        <img src="https://mnenado.storage.yandexcloud.net/images/6/d9c4a889-75be-43ad-af17-581566654b28.jpg" width="200"  alt="chempion">
+       
+        <h3>RICHARD LORD GREY 180g</h3>
+        <p class="price">280 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('RICHARD LORD GREY 180g',280)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=66fb57d4eb233b95f23a6e294a82f4b7_l-5232391-images-thumbs&n=13" width="300"  alt="chempion">
+       
+        <h3>SAFARIY  225g</h3>
+        <p class="price">140 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('SAFARIY  225g',140)">Добавить в корзину</a>
+        
+    </div>
+
+    >
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=66fb57d4eb233b95f23a6e294a82f4b7_l-5232391-images-thumbs&n=13" width="300"  alt="chempion">
+       
+        <h3>SAFARIY  85g</h3>
+        <p class="price">60 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('SAFARIY  85g',60)">Добавить в корзину</a>
+        
+    </div>
+
+><div class="product">
+        <img src="https://basket-25.wbbasket.ru/vol4485/part448532/448532960/images/c516x688/1.webp" width="160"  alt="chempion">
+       
+        <h3>JEMCHUJINA BLACK 85g</h3>
+        <p class="price">75 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('JEMCHUJINA BLACK 85g',75)">Добавить в корзину</a>
+        
+    </div>
+
+>
+<div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=19946460a8d3af90ea4117d5c8ef288edc06969d-13015897-images-thumbs&n=13" width="160"  alt="chempion">
+       
+        <h3>JEMCHUJINA GREEN 85g</h3>
+        <p class="price">140 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('JEMCHUJINA GREEN 85g',140)">Добавить в корзину</a>
+        
+    </div>
+
+>
+<div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=4e3c4036e958ebadc10e99a73cd6001843f472e5-12493630-images-thumbs&n=13" width="200"  alt="chempion">
+       
+        <h3>BETA TEA GREEN 25ШТ</h3>
+        <p class="price">100 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA TEA GREEN 25ШТ',100)">Добавить в корзину</a>
+        
+</div>
+
+>
+<div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=f60de347cf5880556ea8c02db350b3b7e41756d1-7761179-images-thumbs&n=13" width="300"  alt="chempion">
+       
+        <h3>BETA TEA LEMON 25ШТ</h3>
+        <p class="price">100 сом</p>
+        <a class="buy-btn"
+         href=korzina.html
+               onclick="addToCart('BETA TEA LEMON 25ШТ',100)">Добавить в корзину</a>
+        
+    </div>
+
+
+
+
+
+
+
+
+    
+
+    
+    
+              
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+    
+
+    
+
+
+
+
+
+
+    <script>
+function addToCart(name, price){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+        name:name,
+        price:price
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("Товар добавлен в корзину");
+}
+</script>
+</body>
+</html>
